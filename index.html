@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explorer Bag</title>
+  <style>
+    /* Reset & basics */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f7f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      color: #1e90ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Hero */
+    header {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      flex-direction: column;
+      box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin: 0 0 10px 0;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    }
+    header p {
+      font-size: 1.5rem;
+      font-weight: 300;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+    }
+    header .btn {
+      background: #1e90ff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      border: none;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    header .btn:hover {
+      background: #0f68d6;
+    }
+
+    /* Features Section */
+    section.features {
+      background: white;
+      padding: 50px 20px;
+      margin-top: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    }
+    section.features h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.8rem;
+      color: #1e90ff;
+    }
+    .features-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 30px;
+    }
+    .feature {
+      flex: 1 1 220px;
+      background: #f0f8ff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(30, 144, 255, 0.15);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .feature:hover {
+      transform: translateY(-8px);
+    }
+    .feature h3 {
+      margin-bottom: 15px;
+      color: #0f68d6;
+    }
+    .feature p {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    /* Gallery Section */
+    section.gallery {
+      margin-top: 50px;
+    }
+    section.gallery h2 {
+      text-align: center;
+      color: #1e90ff;
+      margin-bottom: 30px;
+      font-size: 2.8rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      height: 200px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    /* About Section */
+    section.about {
+      margin-top: 50px;
+      background: white;
+      padding: 40px 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    }
+    section.about h2 {
+      text-align: center;
+      color: #1e90ff;
+      margin-bottom: 25px;
+      font-size: 2.8rem;
+    }
+    section.about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #999;
+      border-top: 1px solid #ddd;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1.1rem;
+      }
+      .features-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explorer Bag</h1>
+    <p>Adventure-ready. Durable. Your perfect companion.</p>
+    <button class="btn" onclick="alert('Thanks for your interest! Coming soon...')">Buy Now</button>
+  </header>
+
+  <section class="features container">
+    <h2>Why Choose Explorer?</h2>
+    <div class="features-grid">
+      <div class="feature">
+        <h3>Water-Resistant</h3>
+        <p>Keep your gear dry even in the heaviest rain.</p>
+      </div>
+      <div class="feature">
+        <h3>Durable Material</h3>
+        <p>Made from high-quality, abrasion-resistant fabric.</p>
+      </div>
+      <div class="feature">
+        <h3>Comfort Fit</h3>
+        <p>Padded straps and back support for all-day comfort.</p>
+      </div>
+      <div class="feature">
+        <h3>Spacious Design</h3>
+        <p>Multiple compartments for easy organization.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery container">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Explorer bag front view" />
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Explorer bag side view" />
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Explorer bag outdoor" />
+      <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=80" alt="Explorer bag in nature" />
+    </div>
+  </section>
+
+  <section class="about container">
+    <h2>About Explorer</h2>
+    <p>
+      Explorer is designed for adventurers, hikers, and everyday explorers who need a reliable and durable bag. Crafted with premium materials and built to withstand all conditions, the Explorer bag is your trusted partner on every journey.
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2025 Explorer. All rights reserved.
+  </footer>
+
+</body>
+</html>
